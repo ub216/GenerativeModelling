@@ -83,13 +83,13 @@ pip install --no-deps facenet-pytorch pillow
 
 Then run:
 ```sh
-python smile.py --input <path_to_serious_face_image>
+python edit.py --input <path_to_serious_face_image>
 ```
-(see the avilable parameters in smile.py to experiment with)
+(see the avilable parameters in edit.py to experiment with)
 
 ### 7. Results
 #### Results for diffusion model trained on CelebA datasets.
-You can donwload this model from [here](https://drive.google.com/file/d/1Pb9B6iuZvVoaCEp4_dETjzSAUHu9yRqP/view?usp=sharing)
+You can donwload this model from [here](https://huggingface.co/ub216/celeba-diffusion-cfg-smiling)
 
 ![Results1](assets/generated_samples.png)
 
